@@ -1,5 +1,7 @@
 # Kolbatorium — wersja dla developerów
 
+🌐 **Opis, zrzuty ekranu i wskazówki dla nauczycieli:** [Kolbatorium na CappySoft.pl](https://cappysoft.pl/2026/11/08/kolbatorium/)
+
 Edukacyjna gra chemiczna: uczeń łączy pierwiastki i związki w kolbie, dobiera warunki reakcji i odkrywa nowe substancje. Interfejs jest dwujęzyczny (PL/EN), ma tryb jasny i ciemny, a postęp zapisuje się w `localStorage` przeglądarki.
 
 Projekt to czysty HTML + CSS + JavaScript. Nie ma frameworka, bundlera ani `npm install`.
