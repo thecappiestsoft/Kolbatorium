@@ -33,6 +33,7 @@
     K.renderCard();
     K.renderResult();
     K.renderReset(false);
+    K.room.render();
   }
 
   function init() {
@@ -42,6 +43,7 @@
     K.bindFlask();
     showTab("el");
     renderAll();
+    K.room.boot();
   }
 
   Object.assign(K, { setLevel, renderAll, showTab });

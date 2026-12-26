@@ -46,7 +46,7 @@
     $("flask").classList.remove("go", "shake");
   }
 
-  function refresh() { renderSlots(); K.renderTable(); K.renderCompounds(); K.renderCard(); }
+  function refresh() { renderSlots(); K.renderTable(); K.renderCompounds(); K.renderCard(); K.room.render(); }
 
   // ---------- Widok slotów i warunków ----------
   function renderSlots() {
@@ -156,6 +156,7 @@
     if (!levelWasDone && levelDone(st.lvl)) setTimeout(() => K.toast(esc(T.levelDone(K.levelName(st.lvl)))), 2700);
 
     K.renderAll();
+    K.room.reacted();
   }
 
   // Czy wszystkie reakcje danego poziomu zostały przeprowadzone
@@ -166,7 +167,7 @@
   // ---------- Podpowiedź ----------
   function hint() {
     const avail = id => !K.isLocked(id) && K.isFound(id);
-    const cand = K.R.find(r => r.lvl <= st.lvl && !st.rx.includes(r.id) && r.in.every(avail));
+    const cand = K.room.hint(avail) || K.R.find(r => r.lvl <= st.lvl && !st.rx.includes(r.id) && r.in.every(avail));
     if (!cand) { setResult(T => ({ cls: "hint", html: `<div class="msg">${esc(T.hintNone)}</div>` })); return; }
     if (st.score < 5) { setResult(T => ({ cls: "hint", html: `<div class="msg">${esc(T.hintCost)}</div>` })); return; }
     st.score -= 5;

@@ -57,6 +57,14 @@ kolbatorium/
 
 Kolejność skryptów w `index.html` ma znaczenie: teksty → dane → tłumaczenia → `core` → `ui` → `main.js`.
 
+## Zamówienia dla klasy (dodatek)
+
+Przycisk **Praca z klasą** otwiera pokój. Nauczyciel wybiera poziom i liczbę związków, a klasa dostaje na telefony tę samą listę do otrzymania. Każda osoba ma własne laboratorium, a wspólny ekran pokazuje, ile zamówień zrealizowała cała klasa. Szybkość nie jest nagradzana i nie ma rankingu osób. Po rundzie widać reakcje prowadzące do każdego związku. Podpowiedź w rundzie dotyczy pierwszego niezrobionego zamówienia. Własny postęp ucznia zostaje nienaruszony.
+
+Pokój wymaga internetu, ale nie kont ani nazwisk: pseudonimy są losowane. Po odświeżeniu strony wspólny ekran i telefony wracają do pokoju. Bez pokoju gra działa jak dotąd, także bez sieci.
+
+Kod: `js/core/orders.js` (losowanie i drogi syntezy), `js/room.js` (runda), `css/room.css`, `js/core/kapi-room.js` (kopia modułu CappyRoom, nie zmieniać tutaj). Testy: `node tools/room-test.js` (potrzebny Chrome lub Edge).
+
 ## Jak dodać treści
 
 **Pierwiastek** (`js/data/elements.js`), jeden wiersz:

@@ -16,6 +16,7 @@
   if (st.theme !== "light" && st.theme !== "dark") st.theme = null;
 
   function save() {
+    if (K.room && K.room.save()) return; // telefon w pokoju ma osobny zapis
     try { localStorage.setItem(STORE, JSON.stringify(st)); } catch (e) { /* ignoruj */ }
   }
   function reset() {
