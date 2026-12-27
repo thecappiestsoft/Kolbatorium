@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Kolbatorium</title>
+<meta name="cappy-a11y" content="v1">
 <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Atkinson+Hyperlegible:wght@400;700&family=JetBrains+Mono:wght@500;700&display=swap">
@@ -17,6 +18,7 @@
 <link rel="stylesheet" href="css/log.css">
 <link rel="stylesheet" href="css/misc.css">
 <link rel="stylesheet" href="css/room.css">
+<link rel="stylesheet" href="css/cappy-a11y.css">
 </head>
 <body>
 
@@ -56,10 +58,10 @@
         <div class="levels" id="levels" role="group"></div>
       </div>
       <p class="lvlnote" id="lvlnote"></p>
-      <div class="tabs" role="tablist">
+      <div class="tabs"><div role="tablist" style="display:contents">
         <button class="tab" role="tab" id="t-el" aria-selected="true" data-t="tabTable">Układ okresowy</button>
         <button class="tab" role="tab" id="t-cmp" aria-selected="false"><span data-t="compounds">Związki</span> <span id="cmpn"></span></button>
-        <button class="tab" role="tab" id="t-log" aria-selected="false" data-t="tabLog">Dziennik reakcji</button>
+        <button class="tab" role="tab" id="t-log" aria-selected="false" data-t="tabLog">Dziennik reakcji</button></div>
         <input id="q" class="search" type="search" data-t-ph="search" placeholder="Szukaj (np. sód, Fe, kwas)…">
       </div>
       <div id="elwrap">
@@ -149,5 +151,6 @@
 <script src="js/core/kapi-room.js"></script>
 <script src="js/room.js"></script>
 <script src="js/main.js"></script>
+<script src="js/cappy-a11y.js"></script>
 </body>
 </html>
