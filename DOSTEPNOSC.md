@@ -19,11 +19,11 @@ Błędy WCAG w axe przed i po poprawkach: 2670 → 0. Liczone łącznie na wszys
 - [x] Kontrast sprawdzony w każdym motywie i każdej skórce (1.4.3)
 - [x] Pierwiastek trafia do kolby kliknięciem albo klawiszem, przeciąganie nie jest potrzebne (2.5.7)
 - [x] Wynik reakcji i podpowiedzi są ogłaszane (4.1.3)
+- [x] Nazwy pierwiastków w układzie okresowym mają co najmniej 11 px
 
 ## Do zrobienia
 
 - [ ] Test z NVDA i ręczny test klawiaturą.
-- [ ] Nazwy pierwiastków w układzie okresowym mają tylko 8 px. Przy powiększeniu 200% są czytelne, ale warto dodać większy układ.
 
 ## Znane ograniczenia
 
