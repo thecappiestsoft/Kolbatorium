@@ -112,3 +112,9 @@ Powstaje `dist/kolbatorium.html` ze wszystkimi stylami, skryptami i logo w środ
 W opublikowanej wersji gry brakowało końcówki skryptu z logiką: plik urywał się w połowie. Dane, tłumaczenia, style i teksty interfejsu przeniesiono stamtąd bez zmian. Logikę w `js/core` i `js/ui` napisano od nowa na ich podstawie. Zachowanie może więc w szczegółach różnić się od pierwotnego zamysłu, np. kolejnością wybierania podpowiedzi albo tym, co dzieje się z kolbą po reakcji.
 
 © 2026 CappySoft.pl
+
+## Program na Windows, macOS i Linux
+
+Gotowe wersje, które działają bez internetu i przeglądarki, są w [wydaniach](https://github.com/thecappiestsoft/Kolbatorium/releases/latest). Nie mają płatnego podpisu, więc przy pierwszym uruchomieniu system pokaże ostrzeżenie.
+
+Buduje je GitHub Actions z folderu [`desktop/`](desktop): podnieś wersję w `desktop/package.json`, scal zmianę i dodaj tag z tym samym numerem, np. `v1.0.1`. Paczki trafią do szkicu wydania.
